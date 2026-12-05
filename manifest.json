@@ -1,0 +1,39 @@
+{
+  "name": "Pista del Ghiaccio – Cortina d'Ampezzo",
+  "short_name": "Pista Cortina",
+  "description": "Gestione della pista del ghiaccio di Cortina",
+  "lang": "it",
+  "id": "./?app=pista-cortina",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#081A33",
+  "theme_color": "#081A33",
+  "icons": [
+    {
+      "src": "icone/icona-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone/icona-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone/icona-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone/icona-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
